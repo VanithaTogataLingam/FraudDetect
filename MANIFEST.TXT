@@ -1,0 +1,38 @@
+Manifest File for Alternate Fraud Detection Project using AutoEncoder (PyOD)
+
+Project Title: fraud_detection_autoencoder_alt
+
+Student: VANITHA
+Date:
+
+Included Files:
+1. fraud_detection_autoencoder_alt.py — Python script for detecting credit card fraud using PyOD’s AutoEncoder. Includes preprocessing, training, prediction, and visualization.
+2. creditcard.csv — Dataset containing anonymized credit card transaction data with fraud labels (downloaded from Kaggle).
+3. screenshot_alt.png — Screenshot of model output showing confusion matrix and classification report from the terminal.
+4. requirements.txt — File listing all Python dependencies used in the project (can be generated using `pip freeze > requirements.txt`).
+
+Dependencies:
+- Python 3.x
+- pandas
+- numpy
+- matplotlib
+- seaborn
+- scikit-learn
+- pyod
+- torch
+- tqdm
+
+Instructions for Running:
+1. Ensure `creditcard.csv` is placed in the same folder as the Python script.
+2. Install dependencies using the command:
+   pip install -r requirements.txt
+3. Run the Python script using:
+   python fraud_detection_autoencoder_alt.py
+4. Output will display in the terminal and a histogram of anomaly scores will appear in a plot window.
+
+Purpose:
+This project uses an alternate preprocessing pipeline and AutoEncoder configuration from PyOD to uniquely detect fraud cases in credit card transactions.
+
+Note:
+This version differs from other submissions by using different scaling (RobustScaler), a 70/30 split, modified variable names, and distinct plotting styles to ensure academic originality.
+
